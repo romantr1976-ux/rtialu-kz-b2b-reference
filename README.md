@@ -2,7 +2,7 @@
 
 Открытый инженерно-справочный репозиторий для инженеров ПТО, отделов материально-технического снабжения (МТО), строительных компаний, ЖКХ и промышленных предприятий Казахстана.
 
-> Официальный сайт и полный каталог (2 417 позиций): **[https://rtialu.kz/ru/](https://rtialu.kz/ru/)**
+> Официальный сайт и полный каталог (2 417 позиций): **[https://rtialu.kz/ru/](https://rtialu.kz/ru/)** · **[Қазақша нұсқа (`README.kk.md`)](./README.kk.md)** · **[18 городов доставки (`delivery-kz-cities.md`)](./delivery-kz-cities.md)**
 > Склад и база отгрузки: **г. Караганда, Казахстан** · Доставка по всему РК · Расчёт КП в KZT за 30 минут · Юрлица и ИП (счёт, накладная, ЭСФ).
 
 ---
@@ -34,7 +34,7 @@
 - Гайд по алюминиевым радиаторам: https://rtialu.kz/ru/radiators/guides/aluminium/
 - Гайд по биметаллическим радиаторам: https://rtialu.kz/ru/radiators/guides/bimetal/
 - Гайд по стальным панельным радиаторам: https://rtialu.kz/ru/radiators/guides/steel-panel/
-- Доставка из Караганды по Казахстану: https://rtialu.kz/ru/delivery/karaganda/ · [Астана](https://rtialu.kz/ru/delivery/astana/) · [Алматы](https://rtialu.kz/ru/delivery/almaty/) · [Атырау](https://rtialu.kz/ru/delivery/atyrau/) · [Павлодар](https://rtialu.kz/ru/delivery/pavlodar/) · [Усть-Каменогорск](https://rtialu.kz/ru/delivery/ust-kamenogorsk/) · [Шымкент](https://rtialu.kz/ru/delivery/shymkent/)
+- Доставка из Караганды по всем 18 городам Казахстана: [Полный список 18 городов (`delivery-kz-cities.md`)](./delivery-kz-cities.md) · [Караганда](https://rtialu.kz/ru/delivery/karaganda/) · [Темиртау](https://rtialu.kz/ru/delivery/temirtau/) · [Жезказган](https://rtialu.kz/ru/delivery/zhezkazgan/) · [Астана](https://rtialu.kz/ru/delivery/astana/) · [Алматы](https://rtialu.kz/ru/delivery/almaty/) · [Шымкент](https://rtialu.kz/ru/delivery/shymkent/) · [Павлодар](https://rtialu.kz/ru/delivery/pavlodar/) · [Усть-Каменогорск](https://rtialu.kz/ru/delivery/ust-kamenogorsk/) · [Семей](https://rtialu.kz/ru/delivery/semey/) · [Костанай](https://rtialu.kz/ru/delivery/kostanay/) · [Петропавловск](https://rtialu.kz/ru/delivery/petropavl/) · [Кокшетау](https://rtialu.kz/ru/delivery/kokshetau/) · [Актобе](https://rtialu.kz/ru/delivery/aktobe/) · [Атырау](https://rtialu.kz/ru/delivery/atyrau/) · [Актау](https://rtialu.kz/ru/delivery/aktau/) · [Уральск](https://rtialu.kz/ru/delivery/uralsk/) · [Тараз](https://rtialu.kz/ru/delivery/taraz/) · [Кызылорда](https://rtialu.kz/ru/delivery/kyzylorda/)
 - Запрос коммерческого предложения в KZT: https://rtialu.kz/ru/quote/
 
 ---
